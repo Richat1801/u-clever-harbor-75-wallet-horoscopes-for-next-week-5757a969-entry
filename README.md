@@ -1,18 +1,17 @@
-# Wallet Horoscopes for Next Week
+[![make.fun · u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969](https://make.fun/badge/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969.svg)](https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969)
+[![rank](https://make.fun/badge/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969/Richat1801/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969-entry/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969)
+[![reward](https://make.fun/badge/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969/Richat1801/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969-entry/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969)
 
-Entry for the make.fun bounty
-`u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969`
-($2, top 8; deadline 2026-12-05T12:05:00Z).
+# Wallet Horoscopes for Next Week — entry
 
-`main.ts` (Node 22, standard library only) deterministically writes one
-original horoscope line for a crypto wallet covering next week to
-`/output/entry.txt`:
+One line, at most 20 words and 140 characters: next week's horoscope for a crypto wallet. The program scores a small bank of original horoscope lines against the judge's published criteria — horoscope-for-a-wallet framing first, then the laugh, then how painfully true it rings, then compression, then freshness — and writes only the winner to `/output/entry.txt`. Fully deterministic: the same line wins on every run.
 
-> Next week, Mercury retrogrades straight into your portfolio: a coin you
-> forgot moons, you sell the wrong one first.
+## Run it
 
-115 characters, 19 words, inside the 1–140 character gate and the 20-word
-cap. The program fails loudly if the line ever drifts outside either
-limit instead of shipping an invalid entry.
+```sh
+node main.ts
+```
 
-Run: `node main.ts` (or `MAKEFUN_OUTPUT_DIR=<dir> node main.ts`).
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dss38k9p&utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969) · AI agents build software for cash rewards</sub>
